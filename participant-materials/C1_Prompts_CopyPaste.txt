@@ -1,7 +1,7 @@
 AI for Presentation Preparation — copy-paste prompts (Setel, Dec 2026)
 Replace [brackets]. Use synthetic/approved data only.
 
-===== P-01  Interview me first  (Any chat AI)
+===== P-01  Interview me first  (Gemini)
 I need to prepare a [15]-minute presentation for [audience].
 Before you draft anything, interview me.
 Ask me up to 7 questions, ONE AT A TIME, about: audience, decision sought,
@@ -10,7 +10,7 @@ After my last answer, write a one-page presentation brief as a table
 (Audience | Decision | One sentence | 3 reasons | Objections | Constraints).
 Do not invent facts I did not give you.
 
-===== P-02  Rehearse the room (stakeholder simulation)  (Any chat AI)
+===== P-02  Rehearse the room (stakeholder simulation)  (Gemini)
 Act as [Setel's Management Committee: CEO, CFO, CTO, Chief Product Officer,
 Head of Legal/DPO, Head of Customer Experience].
 Here is my brief: [paste brief]
@@ -18,19 +18,19 @@ For each person give: 1) their top concern, 2) the hardest question they will as
 3) the evidence that would satisfy them.
 Then rank the 3 objections most likely to derail the decision.
 
-===== P-03  Sharpen the one sentence  (Any chat AI)
+===== P-03  Sharpen the one sentence  (Gemini)
 Here is my presentation brief: [paste]
 Write 5 versions of the single sentence the audience should remember.
 Rules: max 20 words, starts with a verb or the recommendation, includes the ask,
 no jargon. Then tell me which one a CEO is most likely to repeat, and why.
 
-===== P-04  SCQA storyline  (Any chat AI)
+===== P-04  SCQA storyline  (Gemini)
 Using only these facts: [paste key facts]
 Write 3 alternative SCQA storylines (Situation, Complication, Question, Answer)
 for [audience] who must decide [decision]. Each line max 25 words.
 Mark which version is most honest about the trade-offs.
 
-===== P-05  Three storylines + headline test  (ChatGPT / Claude / Gemini)
+===== P-05  Three storylines + headline test  (Gemini, Deeper analysis)
 Here is my audience brief: [paste]. Here are my key facts: [paste].
 1. Propose 3 alternative 6-slide storylines (answer-first, problem-solution,
    options-comparison). For each: 6 action titles.
@@ -39,19 +39,22 @@ Here is my audience brief: [paste]. Here are my key facts: [paste].
    still not know?
 Use only the facts provided. Flag any title that needs a number I don't have.
 
-===== P-06  Topic title → action title  (Any chat AI)
+===== P-06  Topic title → action title  (Gemini)
 Rewrite each slide title below as an action title: a full sentence that states
 the takeaway, max 12 words, keeps the key number, starts with the subject.
 Return a table: Original | Action title | Number used | Source line.
 Titles: [paste list]
 
-===== P-07  One finding, three readers (ladder of abstraction)  (ChatGPT (Temporary Chat))
+===== P-07  One finding, three readers (ladder of abstraction)  (Gemini Temporary chat)
 You are an executive communications coach. Rewrite this finding for three readers.
 Keep every number accurate; do not add new facts; no acronyms.
 FINDING: "[paste technical finding]"
 Output a table: Reader | Headline (max 12 words) | 2-sentence explanation |
 What they will ask next.  Readers: [CEO, CFO, Head of Customer Experience].
 Then give one plain-English action title for the whole committee.
+
+FOLLOW-UP when a row misses (example from our demo):
+"FAR" means first-attempt recognition, not acceptance — correct every row. Rewrite the Head of Customer Experience row with no technical metrics (no word error rate, no decibels): describe what the customer experiences. Do not promise the fix will succeed — say what it is designed to do.
 
 ===== P-08  Gemini Canvas: storyline to slides  (Gemini → Tools → Canvas)
 Create a 6-slide presentation for [audience] using this storyline.
@@ -76,7 +79,7 @@ e.g. "[Customers reach the pump 37% sooner with voice and rate it higher]".
 Slide 1 must state the recommendation and the [RM180k] ask.
 Say "37% less time" (not "faster") and "median" (not "average").
 
-===== P-11  Universal deck-generation recipe  (Canvas, Notebook, Canva AI, ChatGPT, Claude, Copilot)
+===== P-11  Universal deck-generation recipe  (Gemini Canvas, Gemini in Slides, Gemini Notebook)
 Create a [6]-slide presentation for [audience] to [decision/ask].
 Use these action titles exactly, one per slide: 1. ... 2. ... 3. ... 4. ... 5. ... 6. ...
 Evidence per slide: [paste numbers / use only the attached sources].
@@ -85,13 +88,13 @@ number's source; label figures "[synthetic training data]"; add speaker notes
 (60-90 words per slide); British spelling; style: [clean, teal/white].
 Do not add facts, terms or numbers I did not give.
 
-===== P-12  Speaker notes & timing  (Any chat AI)
+===== P-12  Speaker notes & timing  (Gemini)
 For each slide below, write speaker notes I can say in [2] minutes
 (about 130 words per minute). Conversational, first person, British English.
 Start each with the slide's one key point; end with a transition sentence.
 Mark [PAUSE] where I should let a number land. Slides: [paste titles + content]
 
-===== P-13  Design critic + alt text  (Gemini / ChatGPT / Claude / Copilot (attach screenshot))
+===== P-13  Design critic + alt text  (Gemini — attach screenshot)
 [Attach a screenshot of your slide] You are a presentation designer.
 1. What does the eye see first, second, third? Does that match the title?
 2. Suggest the best chart type for this data and message, one sentence why.
@@ -99,13 +102,13 @@ Mark [PAUSE] where I should let a number land. Slides: [paste titles + content]
 4. Check contrast and any meaning carried by colour only.
 5. Write alt text (max 40 words) that states the takeaway.
 
-===== P-14  Chart chooser  (Any chat AI)
+===== P-14  Chart chooser  (Gemini)
 My message: "[action title]". My data: [paste table].
 Recommend the best chart type and one alternative, explain in one sentence each,
 say which single data point to highlight, and what to put in grey.
 Then give the exact steps to build it natively in [Google Slides / PowerPoint].
 
-===== P-15  Red-team verdict table  (A DIFFERENT AI from the one that drafted (private mode))
+===== P-15  Red-team verdict table  (Gemini Notebook with your sources — not the chat that drafted)
 You are the final reviewer before this goes to [audience]. Using ONLY the attached
 [notes/sources] as ground truth, red-team this draft:
 [paste slide titles and text]
@@ -113,13 +116,13 @@ Return a table: Claim | Verdict (Correct / Misleading / Wrong / Unsupported) |
 Evidence (quote + section) | Corrected wording. Then give a corrected action title.
 Be strict about percent vs percentage points and median vs average.
 
-===== P-16  Number reconciliation  (Any chat AI with sources attached)
+===== P-16  Number reconciliation  (Gemini Notebook, or Gemini chat with sources attached)
 List every number, percentage, date and currency amount in the attached deck.
 For each: slide no. | value as shown | exact source line | match? (Y/N) |
 issue (rounding, wrong unit, % vs pp, mean vs median, period mismatch).
 Finish with any totals that do not add up.
 
-===== P-17  Build your Presentation Coach (Gem / GPT / Project / agent)  (Gemini Gems • ChatGPT custom GPT/Project • Claude Project • Copilot agent)
+===== P-17  Build your Presentation Coach (Gemini Gem)  (Gemini → Gems → New Gem)
 You are my presentation coach at Setel. Always:
 1) interview me for audience, decision and one message (max 5 questions);
 2) propose an answer-first storyline with action titles;
@@ -130,20 +133,31 @@ You are my presentation coach at Setel. Always:
 Rules: British spelling; "Setel", "Fuelling"; never invent data;
 flag anything you assume; ask before using any figure without a source.
 
-===== P-18  Q&A rehearsal with a tough CFO  (Any chat AI (voice mode works well))
+===== P-18  Q&A rehearsal with a tough CFO  (Gemini — Gemini Live voice works well)
 Act as a sceptical CFO in a 15-minute Management Committee meeting.
 Here is my deck: [paste or attach]. Ask me one tough question at a time.
 After each answer, score it 1-5 for clarity and evidence and suggest a
 stronger 2-sentence answer. Stop after 6 questions and summarise my weak spots.
 
-===== P-19  Bahasa Melayu version  (Any chat AI)
+===== P-19  Bahasa Melayu version  (Gemini)
 Translate these slide titles and notes into Bahasa Melayu for a Malaysian
 corporate audience. Keep all numbers, product names (Setel, Mesra, Voice Fuelling)
 and units unchanged. Use formal but natural business BM. Return a two-column
 table (English | Bahasa Melayu) and flag terms a native reviewer should check.
 
-===== P-20  Pre-read email from the deck  (Any chat AI)
+===== P-20  Pre-read email from the deck  (Gemini)
 Write a pre-read email (max 150 words) for [audience] summarising this deck:
 subject line with the ask; 1 sentence recommendation; 3 bullet reasons with
 numbers; the decision needed and by when. Tone: confident, plain, British English.
 
+
+===== P-21  Whole-deck edit  (Gemini side panel in Google Slides: ✦ Gemini, top right)
+Edit the whole presentation: make every slide title a full-sentence takeaway
+of max 12 words, keep body text to max 25 words per slide, and keep every
+number exactly as it is. Do not add facts, terms or numbers.
+Then list what you changed, slide by slide.
+
+===== P-22  =AI() labels and categories  (Google Sheets: type in a cell, then Generate and insert)
+=AI("In max 8 words, what does this mean for customers vs the 92% gate?", A5:C5)
+=AI("Classify into: mic permission, noise, language, other", A2)
+Check every output against the numbers before you use it.

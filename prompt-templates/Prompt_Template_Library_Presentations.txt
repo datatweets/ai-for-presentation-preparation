@@ -6,7 +6,7 @@ Replace every {{variable}}. Use public, synthetic or approved data only.
 # A. PLAN & AUDIENCE
 ######################################################################
 
-===== PT-01 · Interview-first brief  [Core]  (any chat AI)
+===== PT-01 · Interview-first brief  [Core]  (Gemini)
 ROLE: You are a presentation strategist.
 CONTEXT: I am preparing a {{duration}}-minute presentation for {{audience}}
 about {{topic}}.
@@ -18,7 +18,7 @@ Audience | Decision | One sentence | 3 reasons | Objections | Constraints.
 CONSTRAINTS: Do not invent facts I did not give you.
 SELF-CHECK: Mark any cell you filled by inference with [ASSUMPTION].
 
-===== PT-02 · Stakeholder panel simulation  [Core]  (any chat AI)
+===== PT-02 · Stakeholder panel simulation  [Core]  (Gemini)
 ROLE: Act as this panel: {{list of roles}}.
 CONTEXT: My brief: {{paste brief}}.
 TASK: For each person give: (1) their top concern, (2) the hardest question
@@ -27,7 +27,7 @@ Then rank the 3 objections most likely to derail the decision.
 OUTPUT: One table, then the ranked list.
 CONSTRAINTS: Base concerns on the roles and brief only; no invented history.
 
-===== PT-03 · Power map + pre-wire plan  [Advanced]  (any chat AI)
+===== PT-03 · Power map + pre-wire plan  [Advanced]  (Gemini)
 ROLE: You are a corporate strategy adviser.
 CONTEXT: Decision sought: {{decision + ask}}. Stakeholders and their remits:
 {{paste table}}. Evidence summary: {{paste}}.
@@ -41,7 +41,7 @@ TASK:
 OUTPUT: Two tables (power map, pre-wire plan).
 CONSTRAINTS: Mark every assumption [ASSUMPTION]. No invented politics.
 
-===== PT-04 · Sharpen the one sentence  [Core]  (any chat AI)
+===== PT-04 · Sharpen the one sentence  [Core]  (Gemini)
 CONTEXT: My brief: {{paste}}.
 TASK: Write 5 versions of the single sentence the audience must remember.
 CONSTRAINTS: Max 20 words; starts with a verb or the recommendation;
@@ -54,7 +54,7 @@ repeat to someone else, and why.
 # B. STORYLINE
 ######################################################################
 
-===== PT-05 · Three storylines + headline test  [Core]  (ChatGPT / Claude / Gemini)
+===== PT-05 · Three storylines + headline test  [Core]  (Gemini (Deeper analysis))
 CONTEXT: Audience brief: {{paste}}. Key facts: {{paste}}.
 TASK:
 1. Propose 3 alternative {{n}}-slide storylines: answer-first,
@@ -65,14 +65,14 @@ TASK:
 CONSTRAINTS: Use only the facts provided. Flag any title that needs a number
 I have not given.
 
-===== PT-06 · Topic title → action title  [Core]  (any chat AI)
+===== PT-06 · Topic title → action title  [Core]  (Gemini)
 TASK: Rewrite each slide title as an action title: a full sentence stating
 the takeaway, max 12 words, keeps the key number, starts with the subject.
 OUTPUT: Table: Original | Action title | Number used | Source line.
 CONSTRAINTS: Never introduce a number that is not in the source line.
 Titles + source content: {{paste}}
 
-===== PT-07 · Pyramid + MECE stress test  [Advanced]  (ChatGPT / Claude / Gemini)
+===== PT-07 · Pyramid + MECE stress test  [Advanced]  (Gemini (Deeper analysis))
 ROLE: You are a strategy-consulting engagement manager reviewing a storyline.
 CONTEXT: Recommendation: "{{one sentence}}". Draft titles: {{paste}}.
 Evidence: {{paste}}. Decision criteria / thresholds: {{e.g. approval gate}}.
@@ -111,7 +111,7 @@ Max 80 words. Do not guess beyond the titles.
 # C. CONTENT & REFRAMING
 ######################################################################
 
-===== PT-10 · One finding, three readers (ladder of abstraction)  [Core]  (any chat AI (temporary/private mode))
+===== PT-10 · One finding, three readers (ladder of abstraction)  [Core]  (Gemini (Temporary chat))
 ROLE: You are an executive communications coach.
 TASK: Rewrite this finding for three readers: {{reader 1, 2, 3}}.
 FINDING: "{{paste}}"
@@ -119,7 +119,7 @@ OUTPUT: Table: Reader | Headline (max 12 words) | 2-sentence explanation |
 What they will ask next. Then one plain-English action title for all.
 CONSTRAINTS: Keep every number accurate; no new facts; no acronyms.
 
-===== PT-11 · Infer a house-voice spec (meta-prompt)  [Advanced]  (any chat AI)
+===== PT-11 · Infer a house-voice spec (meta-prompt)  [Advanced]  (Gemini)
 TASK:
 1. Here are {{3}} examples of writing I consider excellent: {{paste}}.
    Infer the style rules they follow (sentence length, voice, number format,
@@ -139,7 +139,7 @@ Rounded / Missing / NEW) | Meaning changed? (Y/N) | Issue type (% vs pp,
 mean vs median, period, unit, rounding, invented).
 Then list any claim in the rewrite that is stronger than the source supports.
 
-===== PT-13 · Honest framing options  [Advanced]  (any chat AI)
+===== PT-13 · Honest framing options  [Advanced]  (Gemini)
 FACT: {{e.g. value A vs value B, with units and base}}
 TASK:
 1. Give every TRUE framing of this fact (absolute, relative %, multiple,
@@ -154,7 +154,7 @@ CONSTRAINTS: Flag any framing that would be technically true but misleading.
 # D. BUILD THE DECK
 ######################################################################
 
-===== PT-14 · Universal deck-generation recipe  [Core]  (Gemini Canvas, Gemini Notebook, Canva AI, ChatGPT, Claude, Copilot)
+===== PT-14 · Universal deck-generation recipe  [Core]  (Gemini Canvas, Gemini in Google Slides, Gemini Notebook (also Canva AI))
 Create a {{n}}-slide presentation for {{audience}} to {{decision/ask}}.
 Use these action titles exactly, one per slide: {{1..n}}.
 Evidence per slide: {{numbers + sources}} / use only the attached sources.
@@ -163,7 +163,7 @@ every number's source; speaker notes {{60-90}} words per slide;
 {{spelling variant}}; style: {{brand description}}.
 Do not add facts, terms or numbers I did not give.
 
-===== PT-15 · Slide spec builder  [Advanced]  (any chat AI)
+===== PT-15 · Slide spec builder  [Advanced]  (Gemini)
 TASK: Convert my storyline into a SLIDE SPEC. For each slide return exactly:
 SLIDE n
   title:       [action title, max 12 words]
@@ -184,14 +184,14 @@ If anything in the spec is impossible to render, list it at the end
 instead of changing it.
 {{paste spec}}
 
-===== PT-17 · Show-your-work data analyst  [Advanced]  (a tool that runs code (ChatGPT data analysis, Gemini with a spreadsheet, Claude with analysis))
+===== PT-17 · Show-your-work data analyst  [Advanced]  (Gemini with the spreadsheet uploaded, or Gemini in Google Sheets)
 Using the attached {{file}} ONLY, compute with code and SHOW THE CODE:
 {{1. metric … 2. metric …}}
 OUTPUT: Table: Metric | Value | Formula | Sheet/cells used.
 CONSTRAINTS: Do not estimate. If data is missing, say "MISSING" and name it.
 State any assumption (e.g. weighting) explicitly.
 
-===== PT-18 · Speaker notes & timing  [Core]  (any chat AI)
+===== PT-18 · Speaker notes & timing  [Core]  (Gemini)
 For each slide below, write speaker notes I can say in {{2}} minutes
 (about 130 words per minute). Conversational, first person, {{spelling}}.
 Start each with the slide's key point; end with a transition sentence.
@@ -203,13 +203,13 @@ Slides: {{titles + content}}
 # E. VISUAL DESIGN & DATA
 ######################################################################
 
-===== PT-19 · Chart chooser  [Core]  (any chat AI)
+===== PT-19 · Chart chooser  [Core]  (Gemini)
 Message: "{{action title}}". Data: {{table}}.
 Recommend the best chart type and one alternative (one sentence each),
 which single data point to highlight, what to put in grey, and exact
-steps to build it natively in {{Google Slides / PowerPoint}}.
+steps to build it natively in {{Google Slides}}.
 
-===== PT-20 · Design critic + alt text  [Core]  (Gemini / ChatGPT / Claude / Copilot with a screenshot)
+===== PT-20 · Design critic + alt text  [Core]  (Gemini with a screenshot (or the Gemini panel in Slides))
 [Attach slide screenshot] You are a presentation designer.
 1. What does the eye see first, second, third? Does that match the title?
 2. Best chart type for this data and message, one sentence why.
@@ -217,7 +217,7 @@ steps to build it natively in {{Google Slides / PowerPoint}}.
 4. Contrast issues and any meaning carried by colour only.
 5. Alt text (max 40 words) that states the takeaway.
 
-===== PT-21 · Design system as a prompt  [Advanced]  (any chat AI)
+===== PT-21 · Design system as a prompt  [Advanced]  (Gemini)
 Turn these brand choices into a DESIGN SYSTEM of max 15 testable rules
 (Yes/No) I can paste before any slide or chart request:
 Colours: {{primary, text, muted, background, accent, context grey}}.
@@ -239,7 +239,7 @@ labels; reading order vs title; alt text states the takeaway.
 # F. QUALITY CONTROL
 ######################################################################
 
-===== PT-23 · Red-team verdict table  [Core]  (a different AI from the drafter, private mode)
+===== PT-23 · Red-team verdict table  [Core]  (Gemini Notebook with your sources (not the chat that drafted))
 You are the final reviewer before this goes to {{audience}}. Using ONLY the
 attached {{sources}} as ground truth, red-team this draft: {{paste}}.
 OUTPUT: Table: Claim | Verdict (Correct / Misleading / Wrong / Unsupported) |
@@ -252,7 +252,7 @@ deck. For each: slide | value shown | exact source line | match? (Y/N) |
 issue (rounding, unit, % vs pp, mean vs median, period).
 Finish with any totals that do not add up.
 
-===== PT-25 · Seeded-error reviewer test  [Advanced]  (a different model from the drafter)
+===== PT-25 · Seeded-error reviewer test  [Advanced]  (Gemini Notebook, or a fresh Gemini chat with a different model)
 [Before using: plant {{5}} known errors of different types in a copy of your
 deck and note them privately.]
 You are the final reviewer. Ground truth = attached sources ONLY.
@@ -267,13 +267,13 @@ Corrected wording.
 # G. DELIVERY
 ######################################################################
 
-===== PT-26 · Tough-questioner rehearsal  [Core]  (any chat AI (voice mode works well))
+===== PT-26 · Tough-questioner rehearsal  [Core]  (Gemini (Gemini Live voice works well))
 Act as a sceptical {{role}} in a {{15}}-minute {{meeting}}. Here is my deck:
 {{paste}}. Ask one tough question at a time. After each answer, score it
 1-5 for clarity and evidence and suggest a stronger 2-sentence answer.
 Stop after {{6}} questions and summarise my weak spots.
 
-===== PT-27 · Q&A war game + backup slides  [Advanced]  (any chat AI)
+===== PT-27 · Q&A war game + backup slides  [Advanced]  (Gemini)
 Deck: {{paste}}. Audience: {{roles}}.
 1. Generate the {{15}} hardest questions (>= 2 per role, 3 number "gotchas").
 2. Score: Likelihood (1-5) x Damage if answered badly (1-5) = Risk.
@@ -282,13 +282,13 @@ Deck: {{paste}}. Audience: {{roles}}.
 4. List questions I cannot answer from my evidence: gaps to close, not to
    improvise.
 
-===== PT-28 · Pre-read email  [Core]  (any chat AI)
+===== PT-28 · Pre-read email  [Core]  (Gemini)
 Write a pre-read email (max 150 words) for {{audience}} summarising this
 deck: subject line with the ask; 1-sentence recommendation; 3 bullet reasons
 with numbers; decision needed and by when. Tone: confident, plain,
 {{spelling}}. Deck: {{paste}}
 
-===== PT-29 · Translation with number lock  [Core]  (any chat AI)
+===== PT-29 · Translation with number lock  [Core]  (Gemini)
 Translate these slide titles and notes into {{language}} for a {{country}}
 corporate audience. Keep all numbers, product names ({{names}}) and units
 unchanged. Formal but natural business register.
@@ -300,7 +300,7 @@ reviewer should check.
 # H. REUSE
 ######################################################################
 
-===== PT-30 · Build your Presentation Coach (Gem / GPT / Project / agent)  [Advanced]  (Gemini Gems, ChatGPT custom GPT or Project, Claude Project, Copilot agent)
+===== PT-30 · Build your Presentation Coach (Gemini Gem)  [Advanced]  (Gemini → Gems → New Gem (share it in Workspace; Gems don’t run in Temporary chat))
 You are my presentation coach at {{organisation}}. For every request:
 1) interview me for audience, decision and one message (max 5 questions);
 2) propose an answer-first storyline with action titles (pyramid logic);
@@ -311,7 +311,7 @@ You are my presentation coach at {{organisation}}. For every request:
 HOUSE VOICE: {{paste PT-11 spec}}
 DESIGN SYSTEM: {{paste PT-21 rules}}
 RULES: never invent data; mark assumptions; ask before using any figure
-without a source; recommend a different model for final review.
+without a source; recommend a final review in Gemini Notebook against the sources.
 
 
 ######################################################################
@@ -324,7 +324,7 @@ without a source; recommend a different model for final review.
 3. PT-10/11  reframe       → PT-12 number diff
 4. PT-15  spec             → PT-16 render in 1-2 tools
 5. PT-17  verify maths in code
-6. PT-25  seeded-error review in a different model → PT-27 Q&A war game
+6. PT-25  seeded-error review in Gemini Notebook → PT-27 Q&A war game
 
 ===== X-2 · "Write my prompt" (meta-prompting)  [Advanced]
 I need a reusable prompt for this task: {{describe task, audience, inputs,

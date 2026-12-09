@@ -25,7 +25,7 @@ Every template uses the same six-part anatomy. Once you know it, you can write y
 
 1. **Ground it.** Paste or attach the evidence, and say "use ONLY this". Without that, the model fills gaps with plausible inventions.
 2. **Shape the output.** Tables with a column for *source* or *evidence* make errors visible.
-3. **Separate the jobs.** The model that **writes** should not be the model that **checks**. Use a different tool, or at least a fresh chat, for review.
+3. **Separate the jobs.** The model that **writes** should not be the model that **checks**. Use Gemini Notebook with your sources, or at least a fresh chat with a different model from the picker, for review.
 
 ## Index
 
@@ -46,7 +46,7 @@ Every template uses the same six-part anatomy. Once you know it, you can write y
 ## A. Plan & audience
 
 ### PT-01 · Interview-first brief
-`Core` · **Best in:** any chat AI · **Use when:** the brief is fuzzy and you need to clarify your own thinking before drafting.
+`Core` · **Best in:** Gemini · **Use when:** the brief is fuzzy and you need to clarify your own thinking before drafting.
 
 ```text
 ROLE: You are a presentation strategist.
@@ -63,7 +63,7 @@ SELF-CHECK: Mark any cell you filled by inference with [ASSUMPTION].
 **Watch for:** the model answering its own questions. If it does, say "one question at a time, wait for my answer".
 
 ### PT-02 · Stakeholder panel simulation
-`Core` · **Best in:** any chat AI · **Use when:** you know who is in the room and want to anticipate their reactions.
+`Core` · **Best in:** Gemini · **Use when:** you know who is in the room and want to anticipate their reactions.
 
 ```text
 ROLE: Act as this panel: {{list of roles}}.
@@ -76,7 +76,7 @@ CONSTRAINTS: Base concerns on the roles and brief only; no invented history.
 ```
 
 ### PT-03 · Power map + pre-wire plan
-`Advanced` · **Best in:** any chat AI · **Use when:** a decision meeting has several senior stakeholders and you need to win support *before* the meeting.
+`Advanced` · **Best in:** Gemini · **Use when:** a decision meeting has several senior stakeholders and you need to win support *before* the meeting.
 
 ```text
 ROLE: You are a corporate strategy adviser.
@@ -95,7 +95,7 @@ CONSTRAINTS: Mark every assumption [ASSUMPTION]. No invented politics.
 **Watch for:** invented relationships ("the CFO distrusts the CTO"). Delete them.
 
 ### PT-04 · Sharpen the one sentence
-`Core` · **Best in:** any chat AI · **Use when:** you can't yet say your message in one breath.
+`Core` · **Best in:** Gemini · **Use when:** you can't yet say your message in one breath.
 
 ```text
 CONTEXT: My brief: {{paste}}.
@@ -109,7 +109,7 @@ repeat to someone else, and why.
 ## B. Storyline
 
 ### PT-05 · Three storylines + headline test
-`Core` · **Best in:** ChatGPT / Claude / Gemini · **Use when:** you have the facts but not the order.
+`Core` · **Best in:** Gemini (Deeper analysis) · **Use when:** you have the facts but not the order.
 
 ```text
 CONTEXT: Audience brief: {{paste}}. Key facts: {{paste}}.
@@ -124,7 +124,7 @@ I have not given.
 ```
 
 ### PT-06 · Topic title → action title
-`Core` · **Best in:** any chat AI · **Use when:** your titles are labels ("Results", "Next steps").
+`Core` · **Best in:** Gemini · **Use when:** your titles are labels ("Results", "Next steps").
 
 ```text
 TASK: Rewrite each slide title as an action title: a full sentence stating
@@ -135,7 +135,7 @@ Titles + source content: {{paste}}
 ```
 
 ### PT-07 · Pyramid + MECE stress test
-`Advanced` · **Best in:** ChatGPT / Claude / Gemini · **Use when:** the titles read well but you're not sure the logic holds.
+`Advanced` · **Best in:** Gemini (Deeper analysis) · **Use when:** the titles read well but you're not sure the logic holds.
 
 ```text
 ROLE: You are a strategy-consulting engagement manager reviewing a storyline.
@@ -183,7 +183,7 @@ Max 80 words. Do not guess beyond the titles.
 ## C. Content & reframing
 
 ### PT-10 · One finding, three readers (ladder of abstraction)
-`Core` · **Best in:** any chat AI (temporary/private mode) · **Use when:** technical content must reach non-technical leaders.
+`Core` · **Best in:** Gemini (Temporary chat) · **Use when:** technical content must reach non-technical leaders.
 
 ```text
 ROLE: You are an executive communications coach.
@@ -195,7 +195,7 @@ CONSTRAINTS: Keep every number accurate; no new facts; no acronyms.
 ```
 
 ### PT-11 · Infer a house-voice spec (meta-prompt)
-`Advanced` · **Best in:** any chat AI · **Use when:** you want consistent writing across decks, teams or a custom assistant.
+`Advanced` · **Best in:** Gemini · **Use when:** you want consistent writing across decks, teams or a custom assistant.
 
 ```text
 TASK:
@@ -224,7 +224,7 @@ Then list any claim in the rewrite that is stronger than the source supports.
 ```
 
 ### PT-13 · Honest framing options
-`Advanced` · **Best in:** any chat AI · **Use when:** one number could be presented in several ways.
+`Advanced` · **Best in:** Gemini · **Use when:** one number could be presented in several ways.
 
 ```text
 FACT: {{e.g. value A vs value B, with units and base}}
@@ -240,7 +240,7 @@ CONSTRAINTS: Flag any framing that would be technically true but misleading.
 ## D. Build the deck
 
 ### PT-14 · Universal deck-generation recipe
-`Core` · **Best in:** Gemini Canvas, Gemini Notebook, Canva AI, ChatGPT, Claude, Copilot · **Use when:** you have titles and evidence and want a first draft.
+`Core` · **Best in:** Gemini Canvas, Gemini in Google Slides, Gemini Notebook (also Canva AI) · **Use when:** you have titles and evidence and want a first draft.
 
 ```text
 Create a {{n}}-slide presentation for {{audience}} to {{decision/ask}}.
@@ -253,7 +253,7 @@ Do not add facts, terms or numbers I did not give.
 ```
 
 ### PT-15 · Slide spec builder
-`Advanced` · **Best in:** any chat AI · **Use when:** you'll render in more than one tool or reuse the content later.
+`Advanced` · **Best in:** Gemini · **Use when:** you'll render in more than one tool or reuse the content later.
 
 ```text
 TASK: Convert my storyline into a SLIDE SPEC. For each slide return exactly:
@@ -282,7 +282,7 @@ instead of changing it.
 ```
 
 ### PT-17 · Show-your-work data analyst
-`Advanced` · **Best in:** a tool that runs code (ChatGPT data analysis, Gemini with a spreadsheet, Claude with analysis) · **Use when:** any number on a slide is calculated (totals, weighted averages, % change, costs).
+`Advanced` · **Best in:** Gemini with the spreadsheet uploaded, or Gemini in Google Sheets · **Use when:** any number on a slide is calculated (totals, weighted averages, % change, costs).
 
 ```text
 Using the attached {{file}} ONLY, compute with code and SHOW THE CODE:
@@ -294,7 +294,7 @@ State any assumption (e.g. weighting) explicitly.
 **Why:** language models often make small arithmetic slips. Code makes the calculation checkable.
 
 ### PT-18 · Speaker notes & timing
-`Core` · **Best in:** any chat AI
+`Core` · **Best in:** Gemini
 
 ```text
 For each slide below, write speaker notes I can say in {{2}} minutes
@@ -307,17 +307,17 @@ Slides: {{titles + content}}
 ## E. Visual design & data
 
 ### PT-19 · Chart chooser
-`Core` · **Best in:** any chat AI
+`Core` · **Best in:** Gemini
 
 ```text
 Message: "{{action title}}". Data: {{table}}.
 Recommend the best chart type and one alternative (one sentence each),
 which single data point to highlight, what to put in grey, and exact
-steps to build it natively in {{Google Slides / PowerPoint}}.
+steps to build it natively in {{Google Slides}}.
 ```
 
 ### PT-20 · Design critic + alt text
-`Core` · **Best in:** Gemini / ChatGPT / Claude / Copilot with a screenshot
+`Core` · **Best in:** Gemini with a screenshot (or the Gemini panel in Slides)
 
 ```text
 [Attach slide screenshot] You are a presentation designer.
@@ -329,7 +329,7 @@ steps to build it natively in {{Google Slides / PowerPoint}}.
 ```
 
 ### PT-21 · Design system as a prompt
-`Advanced` · **Best in:** any chat AI · **Use when:** you want consistent, rule-based design critique across a team.
+`Advanced` · **Best in:** Gemini · **Use when:** you want consistent, rule-based design critique across a team.
 
 ```text
 Turn these brand choices into a DESIGN SYSTEM of max 15 testable rules
@@ -357,7 +357,7 @@ labels; reading order vs title; alt text states the takeaway.
 ## F. Quality control
 
 ### PT-23 · Red-team verdict table
-`Core` · **Best in:** a *different* AI from the drafter, private mode
+`Core` · **Best in:** Gemini Notebook with your sources (not the chat that drafted)
 
 ```text
 You are the final reviewer before this goes to {{audience}}. Using ONLY the
@@ -378,7 +378,7 @@ Finish with any totals that do not add up.
 ```
 
 ### PT-25 · Seeded-error reviewer test
-`Advanced` · **Best in:** a different model from the drafter · **Use when:** you want to know how much to trust an AI reviewer.
+`Advanced` · **Best in:** Gemini Notebook, or a fresh Gemini chat with a different model · **Use when:** you want to know how much to trust an AI reviewer.
 
 ```text
 [Before using: plant {{5}} known errors of different types in a copy of your
@@ -394,7 +394,7 @@ Corrected wording.
 ## G. Delivery
 
 ### PT-26 · Tough-questioner rehearsal
-`Core` · **Best in:** any chat AI (voice mode works well)
+`Core` · **Best in:** Gemini (Gemini Live voice works well)
 
 ```text
 Act as a sceptical {{role}} in a {{15}}-minute {{meeting}}. Here is my deck:
@@ -404,7 +404,7 @@ Stop after {{6}} questions and summarise my weak spots.
 ```
 
 ### PT-27 · Q&A war game + backup slides
-`Advanced` · **Best in:** any chat AI
+`Advanced` · **Best in:** Gemini
 
 ```text
 Deck: {{paste}}. Audience: {{roles}}.
@@ -417,7 +417,7 @@ Deck: {{paste}}. Audience: {{roles}}.
 ```
 
 ### PT-28 · Pre-read email
-`Core` · **Best in:** any chat AI
+`Core` · **Best in:** Gemini
 
 ```text
 Write a pre-read email (max 150 words) for {{audience}} summarising this
@@ -427,7 +427,7 @@ with numbers; decision needed and by when. Tone: confident, plain,
 ```
 
 ### PT-29 · Translation with number lock
-`Core` · **Best in:** any chat AI
+`Core` · **Best in:** Gemini
 
 ```text
 Translate these slide titles and notes into {{language}} for a {{country}}
@@ -440,8 +440,8 @@ reviewer should check.
 
 ## H. Reuse
 
-### PT-30 · Build your Presentation Coach (Gem / GPT / Project / agent)
-`Advanced` · **Best in:** Gemini Gems, ChatGPT custom GPT or Project, Claude Project, Copilot agent
+### PT-30 · Build your Presentation Coach (Gemini Gem)
+`Advanced` · **Best in:** Gemini → Gems → New Gem (share it in Workspace; Gems don’t run in Temporary chat)
 
 ```text
 You are my presentation coach at {{organisation}}. For every request:
@@ -454,7 +454,7 @@ You are my presentation coach at {{organisation}}. For every request:
 HOUSE VOICE: {{paste PT-11 spec}}
 DESIGN SYSTEM: {{paste PT-21 rules}}
 RULES: never invent data; mark assumptions; ask before using any figure
-without a source; recommend a different model for final review.
+without a source; recommend a final review in Gemini Notebook against the sources.
 ```
 
 ---
@@ -472,7 +472,7 @@ Run as separate prompts, saving each output and pasting it into the next. Small 
 3. PT-10/11  reframe       → PT-12 number diff
 4. PT-15  spec             → PT-16 render in 1-2 tools
 5. PT-17  verify maths in code
-6. PT-25  seeded-error review in a different model → PT-27 Q&A war game
+6. PT-25  seeded-error review in Gemini Notebook → PT-27 Q&A war game
 ```
 
 ### X-2 · "Write my prompt" (meta-prompting)
@@ -498,7 +498,7 @@ Option A: {{..}}  Option B: {{..}}
 
 ### X-4 · Consistency check (run three times)
 `Advanced` · **Use when:** a judgement matters (e.g. "which storyline?", "is this claim supported?").
-Run the same prompt three times, in fresh chats or different models. **Trust what is stable** across runs. Anything that changes between runs is a sign of uncertainty, and you need to check it by hand.
+Run the same prompt three times, in fresh Gemini chats or with different models from the picker. **Trust what is stable** across runs. Anything that changes between runs is a sign of uncertainty, and you need to check it by hand.
 
 ### X-5 · Author / critic / judge
 `Advanced` · **Use when:** the stakes are high.
