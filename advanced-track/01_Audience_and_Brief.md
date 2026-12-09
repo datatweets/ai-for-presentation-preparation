@@ -1,7 +1,7 @@
 
 # Module 1 (Advanced): power map and blind rehearsal
 
-**Runs alongside:** Core Exercise 1 (9 min) · **Uses:** P1 case brief, P2 notes · **Output:** brief + pre-wire table
+**Runs alongside:** Core Exercise 1 (8 min) · **Uses:** P1 case brief, P2 notes · **Output:** brief + pre-wire table
 
 ## The technique
 
@@ -13,12 +13,12 @@ Three moves:
 2. **Blind rehearsal.** In the Core track, *you* tell the AI what each executive worries about, so it can only repeat your own assumptions back to you. In the Advanced track, the AI gives each executive a **secret concern you have not seen**, and you have to discover it through rehearsal. This is closer to a real meeting.
 3. **Pre-wire plan.** Decide who you meet *before* the committee meets, and what you need from each of them.
 
-## The challenge (9 min)
+## The challenge (8 min)
 
 **Step 1: Power map (3 min).** In a private chat, run PA-01.
 
 ```text
-PA-01  POWER MAP                                            (Any chat AI)
+PA-01  POWER MAP                                                 (Gemini)
 You are a corporate strategy adviser. I am presenting to this committee:
 [paste the stakeholder table from P1].
 Decision sought: [approve phased rollout of Voice Fuelling + RM180k fix budget].
@@ -38,10 +38,10 @@ Rules:
 
 **Check:** Did the AI identify the Head of Legal/DPO as a possible veto (PDPA, voice-data retention)? Did it notice that the CTO *owns* the September GA gate, and that the overall recognition rate (94.8%) is below that gate's 95% threshold? If it missed either, add them yourself.
 
-**Step 2: Blind rehearsal (4 min).** Open a **new** chat, in a different tool if you can. Run PA-02 and do **not** ask to see the hidden agendas until the end.
+**Step 2: Blind rehearsal (3 min).** Open a **new** Gemini chat, with a different model from the picker if you can. Run PA-02 and do **not** ask to see the hidden agendas until the end.
 
 ```text
-PA-02  BLIND REHEARSAL WITH HIDDEN AGENDAS                  (Any chat AI)
+PA-02  BLIND REHEARSAL WITH HIDDEN AGENDAS                       (Gemini)
 Simulate this committee: [list the 6 roles]. Context: [paste my brief].
 
 Before we start, privately assign each member ONE hidden concern that a real

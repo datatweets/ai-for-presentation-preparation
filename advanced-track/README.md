@@ -11,7 +11,7 @@ Tick the statements that are true for you.
 |---|---|
 | ☐ | I use an AI chat tool for real work at least three times a week. |
 | ☐ | I already give AI a role, context, constraints and an output format without thinking about it. |
-| ☐ | I have built (or tried to build) a Gem, custom GPT, Claude Project or Copilot agent. |
+| ☐ | I have built (or tried to build) a Gemini Gem. |
 | ☐ | I have caught an AI tool inventing or changing a number in my own work. |
 | ☐ | I have presented to senior leaders, or prepared material for someone who does. |
 
@@ -26,7 +26,7 @@ You can switch tracks at any module.
 | Core track teaches you to… | The Advanced track teaches you to… |
 |---|---|
 | Use a prompt to get a good output | Design a **workflow** of prompts, models and checks that gets a reliable output every time |
-| Ask one AI tool | Use **two or more models against each other** (author, critic, judge) |
+| Ask one AI tool | Use **two or more models against each other** (author, critic, judge — e.g. Gemini “Everyday help” vs “Deeper analysis”, plus Gemini Notebook as the grounded judge) |
 | Check the output | **Measure** how good your checking is (seeded-error tests, recall) |
 | Follow a prompt from the library | **Write reusable specs** (house voice, slide spec, design system) that any tool can follow |
 | Present the facts honestly | Choose between **honest framings** of the same number and defend that choice |
@@ -35,22 +35,30 @@ You can switch tracks at any module.
 
 | Module | Core exercise | Advanced challenge | Time |
 |---|---|---|---|
-| 1. Audience & brief | Brief with P-01 | **A1: Power map and a blind rehearsal against hidden agendas** | 9 min |
-| 2. Storyline | Ghost deck of 6 action titles | **A2: Pyramid stress test, the case for "no", and a title-only blind read** | 11 min |
+| 1. Audience & brief | Brief with P-01 | **A1: Power map and a blind rehearsal against hidden agendas** | 8 min |
+| 2. Storyline | Ghost deck of 6 action titles | **A2: Pyramid stress test, the case for "no", and a title-only blind read** | 10 min |
 | 3. Reframing | Reframe 3 bullets for one reader | **A3: A reusable house-voice spec and a number-integrity diff** | 8 min |
-| 4. AI drafting | 6-slide draft in one tool | **A4: Spec once, render twice, score both, and verify the maths in code** | 10 min |
-| 5. Visual design | Make over one slide | **A5: Design system as a prompt, an annotated chart and an accessibility audit** | 8 min |
-| 6. Editorial QC | Red-team with P-15 | **A6: Seeded-error test of your reviewer and a Q&A war game** | 4 min (+ after class) |
+| 4. AI drafting | 6-slide draft in one tool | **A4: Spec once, render twice, score both, and verify the maths in code** | 12 min |
+| 5. Visual design | Improve 3 slides with the Gemini side panel | **A5: Design system as a prompt, an annotated chart, an accessibility audit and a whole-deck edit** | 12 min |
+| 6. Editorial QC | Red-team with P-15 | **A6: Seeded-error test of your reviewer and a Q&A war game** | 10 min (+ after class) |
 
 Each module file has the same structure:
 
 1. **The technique.** What it is and why it beats the Core approach.
-2. **The challenge.** Steps and prompts (codes **PA-01 to PA-14**) that fit the exercise time.
+2. **The challenge.** Steps and prompts (codes **PA-01 to PA-15**) that fit the exercise time.
 3. **Success criteria.** How you know you did it well.
 4. **Stretch.** For when you finish early, or for after class.
 5. **Traps.** What the AI tools got wrong when we tested these exercises.
 
-## Ground rules (both tracks)
+## Two kinds of “track” today
+
+The main session also has **Track A** (Voice Fuelling) and **Track B** (your own topic). That choice is about the **topic**. Core vs Advanced is about the **level**:
+
+- **Advanced = Voice Fuelling.** Every challenge here uses P1–P6, the seeded numbers and the model answer, so Advanced participants follow Track A.
+- **On Track B but ticked four or more boxes?** Do the Core exercise on your own topic, then apply one Advanced technique to it (a power map, a pyramid stress test or a house-voice spec).
+- **The Gemini side panel in Google Slides** is part of both levels from Module 5. A5 adds a whole-deck edit driven by your design system.
+
+## Ground rules (all tracks)
 
 - **Synthetic data only.** Everything in the practice pack is invented for training. Never paste real customer, employee or financial data into public AI tools.
 - **Private / temporary mode** for every chat during the exercises.
@@ -72,7 +80,7 @@ Start with these, because both change the story:
 | 2 | [Storyline](02_Storyline.md) | pyramid stress test, the case for "no" |
 | 3 | [Reframing](03_Reframing.md) | house voice, number-integrity diff |
 | 4 | [AI drafting](04_AI_Drafting.md) | slide spec, two tools, maths verified in code |
-| 5 | [Visual design](05_Visual_Design.md) | design system, annotated chart, accessibility |
+| 5 | [Visual design](05_Visual_Design.md) | design system, annotated chart, accessibility, whole-deck edit |
 | 6 | [Editorial QC](06_Editorial_QC.md) | seeded-error test, Q&A war game |
 
 Printable version of all six modules: [C1_Advanced_Track.pdf](C1_Advanced_Track.pdf)

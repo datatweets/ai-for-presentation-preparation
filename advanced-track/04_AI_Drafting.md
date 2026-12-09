@@ -1,22 +1,22 @@
 
 # Module 4 (Advanced): spec once, render twice, verify in code
 
-**Runs alongside:** Core Exercise 4 (10 min) · **Uses:** your ghost deck, P3 workbook, your house-voice spec · **Output:** slide spec + 2 drafts + scorecard + verified numbers
+**Runs alongside:** Core Exercise 4 (12 min) · **Uses:** your ghost deck, P3 workbook, your house-voice spec · **Output:** slide spec + 2 drafts + scorecard + verified numbers
 
 ## The technique
 
 Core participants generate a deck in one tool. Advanced participants separate **what the deck says** from **which tool draws it**:
 
 1. **Slide spec.** A structured description of every slide: title, message, evidence with source, visual, notes and constraints. The spec, not the tool output, is your **single source of truth**. If you change tool, change template or translate, you start again from the spec.
-2. **Render in two tools, then score.** The same spec goes into two tools (e.g. Gemini Canvas and Canva AI, or Gemini Notebook and ChatGPT). You score both against the same rubric, so you are choosing on evidence rather than on first impression.
-3. **Verify the maths in code.** Never trust a language model's arithmetic. Upload P3 to a tool that can **run code** (ChatGPT data analysis, Gemini with a spreadsheet, or a Claude chat with analysis), and ask it to compute the derived numbers *and show the code*.
+2. **Render in two tools, then score.** The same spec goes into two tools (e.g. Gemini Canvas and Gemini in Google Slides, or Gemini Notebook and Canvas). You score both against the same rubric, so you are choosing on evidence rather than on first impression.
+3. **Verify the maths in code.** Never trust a language model's arithmetic. Upload P3 to Gemini (or open it in Google Sheets and use Gemini in Sheets) and ask it to compute the derived numbers *and show the code or formulas*.
 
-## The challenge (10 min)
+## The challenge (12 min)
 
 **Step 1: Build the spec (3 min).**
 
 ```text
-PA-08  SLIDE SPEC BUILDER                                       (Any chat AI)
+PA-08  SLIDE SPEC BUILDER                                            (Gemini)
 Convert my ghost deck into a SLIDE SPEC. For each slide return exactly:
 
 SLIDE n
@@ -33,10 +33,10 @@ Ghost deck: [paste titles]   Evidence: [paste P2 sections 1-4]
 If a slide needs a number that is not in the evidence, write "MISSING".
 ```
 
-**Step 2: Render twice (4 min).** Paste the **same** spec into two tools, adding: *"Build exactly this spec. Do not add facts, terms or numbers."* Use, for example:
+**Step 2: Render twice (5 min).** Paste the **same** spec into two tools, adding: *"Build exactly this spec. Do not add facts, terms or numbers."* Use, for example:
 
 - **Gemini → Tools → Canvas**, then export to Slides
-- **Canva AI → Presentation**, pasting the spec as the prompt
+- **Google Slides → Presentation** (Gemini in Slides), pasting the spec as the prompt
 - **Gemini Notebook → Studio → Slide Deck**, with the spec as the description and *Review slide outline* on
 
 **Step 3: Score (1 min).**
@@ -50,11 +50,11 @@ If a slide needs a number that is not in the evidence, write "MISSING".
 | Editable output (native charts, real text, not images) | | |
 | **Total /10** | | |
 
-**Step 4: Verify in code (2 min).** Upload **P3_Beta_Metrics_SYNTHETIC.xlsx**:
+**Step 4: Verify in code (3 min).** Upload **P3_Beta_Metrics_SYNTHETIC.xlsx**:
 
 ```text
-PA-09  SHOW-YOUR-WORK DATA ANALYST              (ChatGPT / Gemini / Claude with
-                                                  code execution + file upload)
+PA-09  SHOW-YOUR-WORK DATA ANALYST              (Gemini with file upload, or
+                                                  Gemini in Google Sheets)
 Using the attached workbook ONLY, compute with code and show the code:
 1. Weighted overall first-attempt recognition (Language sheet).
 2. Weighted recognition for English + Bahasa Melayu only (re-weighted to 100%).
@@ -77,12 +77,13 @@ Expected results to check against: **94.8%**, **95.6%**, overall fails / Phase 1
 ## Stretch
 
 - **Revise one slide only.** In Gemini Notebook, use the single-slide revise option. In Canvas, ask for "change slide 3 only and keep everything else identical". Check that nothing else changed.
-- **Native chart.** Ask the code-capable tool to produce the language-accuracy chart as an image *and* give you the exact steps to rebuild it natively in Google Slides or PowerPoint, so the numbers stay editable.
+- **Native chart.** Ask the code-capable tool to produce the language-accuracy chart as an image *and* give you the exact steps to rebuild it natively in Google Slides (Sheets → Insert → Chart → link), so the numbers stay editable.
 - **Spec → pre-read.** Use the same spec to generate the 150-word pre-read email (P-20). Same source, different format.
 
 ## Traps seen in testing
 
 - **Gemini Canvas** called a **median** an "average", and put noisy-station figures into a per-language chart.
 - **Gemini Notebook** invented the term "CapEx" for the fix budget, and fell back to topic titles despite instructions. Use *Review slide outline* and correct the titles **before** generation.
-- **Canva AI** wrote "Fueling" (US spelling), and got the logic of the Mandarin phase wrong.
+- **Gemini in Google Slides** kept the exact titles but plotted noisy stations as a language, started the axis at 75%, and skipped the speaker notes it was asked for (while saying they were ready).
+- **Canva AI** (trainer demo) wrote "Fueling" (US spelling), and got the logic of the Mandarin phase wrong.
 - Tools that draw charts as **images** make later number fixes painful. Score "editable output" seriously.

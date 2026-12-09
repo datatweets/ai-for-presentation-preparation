@@ -1,7 +1,7 @@
 
 # Module 2 (Advanced): pyramid stress test and the case for "no"
 
-**Runs alongside:** Core Exercise 2 (11 min) · **Uses:** P1, P2, P3, P5 ghost deck · **Output:** tested ghost deck + appendix plan
+**Runs alongside:** Core Exercise 2 (10 min) · **Uses:** P1, P2, P3, P5 ghost deck · **Output:** tested ghost deck + appendix plan
 
 ## The technique
 
@@ -11,12 +11,12 @@ A ghost deck of good action titles can still be **logically weak**. The titles c
 2. **Steelman the "no".** Build the *strongest* honest case for **rejecting** your proposal. If you can't answer it, your deck isn't ready. The answers become your appendix.
 3. **Title-only blind read.** Give **only your slide titles** to a model that has seen nothing else. If it can't say what decision you want, your titles aren't doing their job.
 
-## The challenge (11 min)
+## The challenge (10 min)
 
 **Step 1: Pyramid (4 min).**
 
 ```text
-PA-03  PYRAMID + MECE STRESS TEST                       (ChatGPT / Claude / Gemini)
+PA-03  PYRAMID + MECE STRESS TEST                       (Gemini, Deeper analysis)  
 Here is my recommendation: "[one sentence]".
 Here are my draft action titles: [paste 6 titles].
 Here is my evidence: [paste P2 sections 1-4, or the P3 summary].
@@ -34,10 +34,10 @@ Do not add facts. Flag any argument that needs a number I have not given.
 
 **Check the gate maths yourself.** The overall rate across all four languages is 94.8%, which fails the 95% overall gate. English + Bahasa Melayu together: (0.52 × 96.1 + 0.31 × 94.8) ÷ 0.83 = **95.6%**, which passes. Did the AI find that a *phased* recommendation is what makes the gate work?
 
-**Step 2: Steelman the "no" (4 min).** Use a **different** model from step 1.
+**Step 2: Steelman the "no" (3 min).** Use a **different** model from step 1: open a fresh Gemini chat and switch the model picker (e.g. Everyday help ↔ Deeper analysis).
 
 ```text
-PA-04  STEELMAN THE OPPOSITE                                (A different AI)
+PA-04  STEELMAN THE OPPOSITE                                (Fresh Gemini chat, other model)
 You are a respected executive who believes we should NOT approve this
 proposal now. Using ONLY the evidence below, build the strongest honest case
 for waiting or rejecting. No straw men, and no facts that are not in the evidence.
@@ -85,4 +85,4 @@ If the blind reader can't answer questions 1–3, rewrite your titles until it c
 
 - Models often **"fix" the gate problem by quoting the latest week** (95.4% in week 8) as if it were the beta result. You can use it, but label it as "latest week", next to the 8-week figure.
 - MECE checks by AI are **generous**. A model will say "these are MECE" about arguments that clearly overlap ("customers love it" and "customers are faster"). Push back: *"Name the overlap. If there is none, prove it."*
-- A steelman built by the **same** model that wrote your deck tends to be weak. Use a different model.
+- A steelman built in the **same** chat that wrote your deck tends to be weak. Use a fresh chat and a different model from the Gemini picker.
