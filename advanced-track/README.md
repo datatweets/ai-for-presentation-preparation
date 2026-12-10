@@ -1,6 +1,6 @@
 # Advanced Track: overview
 
-**You already write good prompts.** This track is for you. It uses the same case (Voice Fuelling), the same practice pack (P1–P5) and the **same exercise time slots** as the Core track. Only the challenge is harder. When the trainer says *"Exercise 3, eight minutes"*, Core participants open the workbook and you open the Advanced module 3 challenge.
+**You already write good prompts.** This track is for you. It uses the same case (Voice Fuelling), the same practice pack (P1–P5) and the **same exercise time slots** as the Core track. Only the challenge is harder. When the trainer says *"Exercise 3"*, Core participants open the workbook and you open the Advanced module 3 challenge.
 
 ## Which track should I follow?
 
@@ -32,14 +32,14 @@ You can switch tracks at any module.
 
 ## The six modules
 
-| Module | Core exercise | Advanced challenge | Time |
-|---|---|---|---|
-| 1. Audience & brief | Brief with P-01 | **A1: Power map and a blind rehearsal against hidden agendas** | 8 min |
-| 2. Storyline | Ghost deck of 6 action titles | **A2: Pyramid stress test, the case for "no", and a title-only blind read** | 10 min |
-| 3. Reframing | Reframe 3 bullets for one reader | **A3: A reusable house-voice spec and a number-integrity diff** | 8 min |
-| 4. AI drafting | 6-slide draft in one tool | **A4: Spec once, render twice, score both, and verify the maths in code** | 12 min |
-| 5. Visual design | Improve 3 slides with the Gemini side panel | **A5: Design system as a prompt, an annotated chart, an accessibility audit and a whole-deck edit** | 12 min |
-| 6. Editorial QC | Red-team with P-15 | **A6: Seeded-error test of your reviewer and a Q&A war game** | 10 min (+ after class) |
+| Module | Core exercise | Advanced challenge |
+|---|---|---|
+| 1. Audience & brief | Brief with P-01 | **A1: Power map and a blind rehearsal against hidden agendas** |
+| 2. Storyline | Ghost deck of 6 action titles | **A2: Pyramid stress test, the case for "no", and a title-only blind read** |
+| 3. Reframing | Reframe 3 bullets for one reader | **A3: A reusable house-voice spec and a number-integrity diff** |
+| 4. AI drafting | 6-slide draft in one tool | **A4: Spec once, render twice, score both, and verify the maths in code** |
+| 5. Visual design | Improve 3 slides with the Gemini side panel | **A5: Design system as a prompt, an annotated chart, an accessibility audit and a whole-deck edit** |
+| 6. Editorial QC | Red-team with P-15 | **A6: Seeded-error test of your reviewer and a Q&A war game** |
 
 Each module file has the same structure:
 

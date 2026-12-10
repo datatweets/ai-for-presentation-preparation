@@ -1,6 +1,6 @@
 # Module 3 (Advanced): house voice and number integrity
 
-**Runs alongside:** Core Exercise 3 (8 min) · **Uses:** P4 slides 5–7, P3 · **Output:** reusable house-voice spec + verified rewrites
+**Runs alongside:** Core Exercise 3 · **Uses:** P4 slides 5–7, P3 · **Output:** reusable house-voice spec + verified rewrites
 
 ## The technique
 
@@ -10,9 +10,9 @@ Core participants rewrite three bullets for one reader. Advanced participants bu
 2. **A number-integrity diff.** Every rewrite is a chance for a number to change silently: rounding, a wrong unit, "average" instead of "median", "%" instead of "pp". So after each rewrite you ask a model to **diff every number** between the source and the output.
 3. **Honest framing choice.** The same fact can be framed in several *true* ways that leave very different impressions. Choosing between them is an ethical decision as well as a stylistic one.
 
-## The challenge (8 min)
+## The challenge
 
-**Step 1: Infer the house voice (3 min).**
+**Step 1: Infer the house voice.**
 
 ```text
 PA-06  INFER A HOUSE-VOICE SPEC (META-PROMPT)                        (Gemini)
@@ -32,7 +32,7 @@ answer, or from your own best past work]
 
 Edit the spec. Delete any rule you can't test, and keep it to 12 lines or fewer. **Save it.** You'll reuse it in Modules 4 and 6.
 
-**Step 2: Rewrite, then diff (4 min).** Rewrite P4 slides 5–7 for the **CFO**, with your spec pasted at the top. Then, in a **different** chat:
+**Step 2: Rewrite, then diff.** Rewrite P4 slides 5–7 for the **CFO**, with your spec pasted at the top. Then, in a **different** chat:
 
 ```text
 PA-07  NUMBER-INTEGRITY DIFF                                          (Gemini)
@@ -49,7 +49,7 @@ Then list any claim in the rewrite that is stronger than the source supports.
 
 Any row marked **NEW** or **Meaning changed = Y** must be fixed before you move on.
 
-**Step 3: Choose the honest framing (1 min).** For "voice median 8.9 s vs one-tap 14.2 s", the true framings include:
+**Step 3: Choose the honest framing.** For "voice median 8.9 s vs one-tap 14.2 s", the true framings include:
 
 | Framing | Impression | When it is the right choice |
 |---|---|---|

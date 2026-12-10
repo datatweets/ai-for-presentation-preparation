@@ -1,6 +1,6 @@
 # Module 5 (Advanced): design system, annotated chart, accessibility audit
 
-**Runs alongside:** Core Exercise 5 (12 min, Gemini side panel in Google Slides) · **Uses:** your draft deck, P3 · **Output:** design-system prompt + one rebuilt chart slide + audit table
+**Runs alongside:** Core Exercise 5 · **Uses:** your draft deck, P3 · **Output:** design-system prompt + one rebuilt chart slide + audit table
 
 ## The technique
 
@@ -10,9 +10,9 @@ Core participants ask an AI to critique one slide. Advanced participants give th
 2. **Annotated chart.** Executives don't read charts; they read **annotations**. The best chart slide has one highlighted data point, a reference line (e.g. the 92% gate) and a short label that states the takeaway on the chart itself.
 3. **Accessibility audit.** Contrast ratio, meaning carried by colour alone, font sizes for screen-sharing on Google Meet, and alt text. These are checks with right answers, so they suit AI well, as long as you verify the ratios.
 
-## The challenge (12 min)
+## The challenge
 
-**Step 1: Write the design system (2 min).**
+**Step 1: Write the design system.**
 
 ```text
 PA-10  DESIGN SYSTEM AS A PROMPT                                     (Gemini)
@@ -29,7 +29,7 @@ Return max 15 rules, each testable (Yes/No). Then list the 3 rules most often
 broken in corporate decks.
 ```
 
-**Step 2: Rebuild the language-accuracy chart (4 min).**
+**Step 2: Rebuild the language-accuracy chart.**
 
 ```text
 PA-11  ANNOTATED CHART SPEC                                          (Gemini)
@@ -50,7 +50,7 @@ Tamil 88.7 (first-attempt recognition %, share of sessions 52/31/11/6%).
 
 Build it natively. The **92% gate line** and the **highlighted Tamil bar** should make the action title visible at a glance.
 
-**Step 3: Accessibility audit (2 min).** Screenshot the slide and attach it:
+**Step 3: Accessibility audit.** Screenshot the slide and attach it:
 
 ```text
 PA-12  ACCESSIBILITY AUDIT                                 (Gemini with a
@@ -66,7 +66,7 @@ together; (5) chart has direct labels; (6) reading order matches the title;
 
 AI estimates contrast from screenshots, and those estimates are **approximate**. For any borderline result, check the hex values in a contrast checker (e.g. WebAIM).
 
-**Step 4: Apply the system to the whole deck (4 min).** Core participants run a whole-deck edit (P-21) in the **✦ Gemini side panel** in Google Slides. You run yours from your design system instead. Paste your PA-10 spec into the panel with:
+**Step 4: Apply the system to the whole deck.** Core participants run a whole-deck edit (P-21) in the **✦ Gemini side panel** in Google Slides. You run yours from your design system instead. Paste your PA-10 spec into the panel with:
 
 ```text
 PA-15  DESIGN-SYSTEM WHOLE-DECK EDIT          (Gemini side panel in Google Slides)

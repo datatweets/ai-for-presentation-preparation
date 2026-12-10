@@ -1,6 +1,6 @@
 # Module 1 (Advanced): power map and blind rehearsal
 
-**Runs alongside:** Core Exercise 1 (8 min) · **Uses:** P1 case brief, P2 notes · **Output:** brief + pre-wire table
+**Runs alongside:** Core Exercise 1 · **Uses:** P1 case brief, P2 notes · **Output:** brief + pre-wire table
 
 ## The technique
 
@@ -12,9 +12,9 @@ Three moves:
 2. **Blind rehearsal.** In the Core track, *you* tell the AI what each executive worries about, so it can only repeat your own assumptions back to you. In the Advanced track, the AI gives each executive a **secret concern you have not seen**, and you have to discover it through rehearsal. This is closer to a real meeting.
 3. **Pre-wire plan.** Decide who you meet *before* the committee meets, and what you need from each of them.
 
-## The challenge (8 min)
+## The challenge
 
-**Step 1: Power map (3 min).** In a private chat, run PA-01.
+**Step 1: Power map.** In a private chat, run PA-01.
 
 ```text
 PA-01  POWER MAP                                                 (Gemini)
@@ -37,7 +37,7 @@ Rules:
 
 **Check:** Did the AI identify the Head of Legal/DPO as a possible veto (PDPA, voice-data retention)? Did it notice that the CTO *owns* the September GA gate, and that the overall recognition rate (94.8%) is below that gate's 95% threshold? If it missed either, add them yourself.
 
-**Step 2: Blind rehearsal (3 min).** Open a **new** Gemini chat, with a different model from the picker if you can. Run PA-02 and do **not** ask to see the hidden agendas until the end.
+**Step 2: Blind rehearsal.** Open a **new** Gemini chat, with a different model from the picker if you can. Run PA-02 and do **not** ask to see the hidden agendas until the end.
 
 ```text
 PA-02  BLIND REHEARSAL WITH HIDDEN AGENDAS                       (Gemini)
@@ -56,7 +56,7 @@ weak. After 6 questions, STOP and reveal:
 3. the single sentence I should have said to address it.
 ```
 
-**Step 3: Pre-wire table (2 min).** Turn what you learned into a plan. Add this table to your brief:
+**Step 3: Pre-wire table.** Turn what you learned into a plan. Add this table to your brief:
 
 | Who | Meet before the committee? | What I need from them | What I will show them | Fallback if they say no |
 |---|---|---|---|---|

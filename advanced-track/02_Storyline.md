@@ -1,6 +1,6 @@
 # Module 2 (Advanced): pyramid stress test and the case for "no"
 
-**Runs alongside:** Core Exercise 2 (10 min) · **Uses:** P1, P2, P3, P5 ghost deck · **Output:** tested ghost deck + appendix plan
+**Runs alongside:** Core Exercise 2 · **Uses:** P1, P2, P3, P5 ghost deck · **Output:** tested ghost deck + appendix plan
 
 ## The technique
 
@@ -10,9 +10,9 @@ A ghost deck of good action titles can still be **logically weak**. The titles c
 2. **Steelman the "no".** Build the *strongest* honest case for **rejecting** your proposal. If you can't answer it, your deck isn't ready. The answers become your appendix.
 3. **Title-only blind read.** Give **only your slide titles** to a model that has seen nothing else. If it can't say what decision you want, your titles aren't doing their job.
 
-## The challenge (10 min)
+## The challenge
 
-**Step 1: Pyramid (4 min).**
+**Step 1: Pyramid.**
 
 ```text
 PA-03  PYRAMID + MECE STRESS TEST                       (Gemini, Deeper analysis)  
@@ -33,7 +33,7 @@ Do not add facts. Flag any argument that needs a number I have not given.
 
 **Check the gate maths yourself.** The overall rate across all four languages is 94.8%, which fails the 95% overall gate. English + Bahasa Melayu together: (0.52 × 96.1 + 0.31 × 94.8) ÷ 0.83 = **95.6%**, which passes. Did the AI find that a *phased* recommendation is what makes the gate work?
 
-**Step 2: Steelman the "no" (3 min).** Use a **different** model from step 1: open a fresh Gemini chat and switch the model picker (e.g. Everyday help ↔ Deeper analysis).
+**Step 2: Steelman the "no".** Use a **different** model from step 1: open a fresh Gemini chat and switch the model picker (e.g. Everyday help ↔ Deeper analysis).
 
 ```text
 PA-04  STEELMAN THE OPPOSITE                                (Fresh Gemini chat, other model)
@@ -52,7 +52,7 @@ Return:
 
 Turn each of the top 3 arguments into an **appendix slide title** (an action title that answers it). Example: *"Tamil users keep tap-to-fuel and get voice in March once accuracy reaches 92%."*
 
-**Step 3: Title-only blind read (3 min).** In a **fresh** chat with no other context:
+**Step 3: Title-only blind read.** In a **fresh** chat with no other context:
 
 ```text
 PA-05  TITLE-ONLY BLIND READ                                     (Fresh chat)

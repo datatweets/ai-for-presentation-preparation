@@ -1,6 +1,6 @@
 # Module 4 (Advanced): spec once, render twice, verify in code
 
-**Runs alongside:** Core Exercise 4 (12 min) · **Uses:** your ghost deck, P3 workbook, your house-voice spec · **Output:** slide spec + 2 drafts + scorecard + verified numbers
+**Runs alongside:** Core Exercise 4 · **Uses:** your ghost deck, P3 workbook, your house-voice spec · **Output:** slide spec + 2 drafts + scorecard + verified numbers
 
 ## The technique
 
@@ -10,9 +10,9 @@ Core participants generate a deck in one tool. Advanced participants separate **
 2. **Render in two tools, then score.** The same spec goes into two tools (e.g. Gemini Canvas and Gemini in Google Slides, or Gemini Notebook and Canvas). You score both against the same rubric, so you are choosing on evidence rather than on first impression.
 3. **Verify the maths in code.** Never trust a language model's arithmetic. Upload P3 to Gemini and ask it to compute the derived numbers *and show the code or formulas*.
 
-## The challenge (12 min)
+## The challenge
 
-**Step 1: Build the spec (3 min).**
+**Step 1: Build the spec.**
 
 ```text
 PA-08  SLIDE SPEC BUILDER                                            (Gemini)
@@ -32,13 +32,13 @@ Ghost deck: [paste titles]   Evidence: [paste P2 sections 1-4]
 If a slide needs a number that is not in the evidence, write "MISSING".
 ```
 
-**Step 2: Render twice (5 min).** Paste the **same** spec into two tools, adding: *"Build exactly this spec. Do not add facts, terms or numbers."* Use, for example:
+**Step 2: Render twice.** Paste the **same** spec into two tools, adding: *"Build exactly this spec. Do not add facts, terms or numbers."* Use, for example:
 
 - **Gemini → Tools → Canvas**, then export to Slides
 - **Google Slides → Presentation** (Gemini in Slides), pasting the spec as the prompt
 - **Gemini Notebook → Studio → Slide Deck**, with the spec as the description and *Review slide outline* on
 
-**Step 3: Score (1 min).**
+**Step 3: Score.**
 
 | Criterion (0–2 each) | Tool A | Tool B |
 |---|---|---|
@@ -49,7 +49,7 @@ If a slide needs a number that is not in the evidence, write "MISSING".
 | Editable output (native charts, real text, not images) | | |
 | **Total /10** | | |
 
-**Step 4: Verify in code (3 min).** Upload **P3_Beta_Metrics_SYNTHETIC.xlsx**:
+**Step 4: Verify in code.** Upload **P3_Beta_Metrics_SYNTHETIC.xlsx**:
 
 ```text
 PA-09  SHOW-YOUR-WORK DATA ANALYST              (Gemini with file upload)

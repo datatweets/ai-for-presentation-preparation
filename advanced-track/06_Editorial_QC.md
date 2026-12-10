@@ -1,6 +1,6 @@
 # Module 6 (Advanced): test your reviewer, then war-game the Q&A
 
-**Runs alongside:** Core Exercise 6 (10 min in class, finish after class) · **Uses:** your draft deck, P2, P3 · **Output:** reviewer scorecard + Q&A war-game table + backup slide list
+**Runs alongside:** Core Exercise 6 · **Uses:** your draft deck, P2, P3 · **Output:** reviewer scorecard + Q&A war-game table + backup slide list
 
 ## The technique
 
@@ -10,9 +10,9 @@ Core participants red-team their deck in Gemini Notebook against the sources. Th
 2. **Claim trace.** Every claim maps to an exact source line. Every claim without one is either cut or marked as an assumption.
 3. **Q&A war game.** List the hardest questions, rank them by **likelihood × damage**, and prepare a backup slide or a two-sentence answer for the top ones.
 
-## The challenge (10 min in class, about 15 min after class)
+## The challenge (after class)
 
-**Step 1: Seed the errors (in class, 2 min).** Copy your draft. Plant exactly **5** errors and write them down privately, **one of each type**:
+**Step 1: Seed the errors.** Copy your draft. Plant exactly **5** errors and write them down privately, **one of each type**:
 
 | # | Error type | Example |
 |---|---|---|
@@ -22,7 +22,7 @@ Core participants red-team their deck in Gemini Notebook against the sources. Th
 | 4 | Unsupported claim | "Voice will make Setel the #1 app" |
 | 5 | Compliance error | "We never store customers' voices" |
 
-**Step 2: Blind review (in class, 4 min).** In a **fresh** context from the one that drafted the deck — Gemini Notebook with your sources, or a new Gemini chat with a different model from the picker:
+**Step 2: Blind review.** In a **fresh** context from the one that drafted the deck — Gemini Notebook with your sources, or a new Gemini chat with a different model from the picker:
 
 ```text
 PA-13  BLIND REVIEW (SEEDED-ERROR TEST)                         (Notebook / fresh chat)
@@ -37,7 +37,7 @@ every claim.
 [paste deck text]
 ```
 
-**Step 3: Score the reviewer (in class, 4 min to start; finish after class).**
+**Step 3: Score the reviewer.**
 
 | | Count |
 |---|---|
