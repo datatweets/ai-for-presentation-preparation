@@ -18,6 +18,22 @@ Audience | Decision | One sentence | 3 reasons | Objections | Constraints.
 CONSTRAINTS: Do not invent facts I did not give you.
 SELF-CHECK: Mark any cell you filled by inference with [ASSUMPTION].
 
+===== PT-01A · Answer the interview from your sources  [Core]  (Gemini Notebook, then the PT-01 chat)
+ROLE: You are a research assistant working only from my sources.
+CONTEXT: I am answering an AI interview for a presentation brief for {{audience}}.
+My decision (use it for the Decision and One sentence rows): {{your decision, verb first}}.
+TASK: Using ONLY {{my sources}}, answer the 7 interview questions below.
+CONSTRAINTS: Max 25 words per answer. Copy numbers exactly, with the same
+measure and unit. Ignore {{unverified sections}}. Add no new facts; if the
+sources do not say, write "Not in sources".
+OUTPUT: Only a table with 2 columns (Question | Answer) and these 7 rows:
+1 Audience · 2 Decision · 3 One sentence · 4 Evidence (3 strongest numbers) ·
+5 Objections (3, with a one-line answer each) · 6 Constraints · 7 Tone.
+THEN, in the interview chat, when question 1 appears, paste:
+"Here are my answers to all 7 questions. Use only these answers. Write the
+brief table now: max 25 words per cell, no notes before or after the table."
++ the table.
+
 ===== PT-02 · Stakeholder panel simulation  [Core]  (Gemini)
 ROLE: Act as this panel: {{list of roles}}.
 CONTEXT: My brief: {{paste brief}}.

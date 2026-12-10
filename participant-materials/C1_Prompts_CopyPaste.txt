@@ -10,6 +10,24 @@ After my last answer, write a one-page presentation brief as a table
 (Audience | Decision | One sentence | 3 reasons | Objections | Constraints).
 Do not invent facts I did not give you.
 
+===== P-01A  Answer the interview from your sources  (Gemini Notebook, then the P-01 chat)
+Step 1 · Gemini Notebook with [P1 and P2] ticked:
+Using ONLY [P1 and P2], answer the 7 interview questions for my presentation brief.
+My decision (use it for the Decision and One sentence rows): [your decision, verb first, e.g. Approve Phase 1 (English and BM) in January 2027 and RM180k for the Tamil and noise fix; Mandarin and Tamil follow in March once each reaches 92%].
+Rules: max 25 words per answer. Copy numbers exactly; say "median" and "37% less time", never "average" or "faster". Ignore the unverified claims in [P2 section 5]. Add no new facts; if the sources do not say, write "Not in sources".
+Return only a table with 2 columns (Question | Answer) and these 7 rows:
+1 Audience: who is in the room and what each person worries about
+2 Decision: what they approve, phases, timing and budget
+3 One sentence: what they should remember
+4 Evidence: the 3 strongest numbers
+5 Objections: the 3 hardest pushbacks and a one-line answer to each
+6 Constraints: time, slides, data rules, claims to avoid
+7 Tone: how the presentation should sound
+
+Step 2 · in the P-01 chat, when Gemini asks question 1, paste:
+Here are my answers to all 7 questions (from Gemini Notebook). Use only these answers. Write the brief table now: max 25 words per cell, no notes before or after the table.
+[paste the Notebook table]
+
 ===== P-02  Rehearse the room (stakeholder simulation)  (Gemini)
 Act as [Setel's Management Committee: CEO, CFO, CTO, Chief Product Officer,
 Head of Legal/DPO, Head of Customer Experience].

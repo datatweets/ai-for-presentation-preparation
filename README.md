@@ -9,11 +9,11 @@ Participant materials for a 3-hour hands-on workshop on using AI tools to plan, 
 
 | Folder | What's inside |
 |---|---|
-| `participant-materials/` | Joining instructions, Secure AI use card, illustrated participant workbook, prompt library (P-01 to P-21, also as copy-paste `.txt`), checklists for verification, visual design and chart choice |
+| `participant-materials/` | Joining instructions, Secure AI use card, illustrated participant workbook, prompt library (P-01 to P-21 plus P-01A, also as copy-paste `.txt`), checklists for verification, visual design and chart choice |
 | `slides/` | Workshop slide deck (PDF) |
 | `practice-pack/` | Case brief, raw source notes, synthetic beta metrics (`.xlsx`), a weak "before" deck to critique, and a storyboard / audience brief template |
 | [`advanced-track/`](advanced-track/) | Harder challenges for every module, for participants who already prompt fluently (prompts PA-01 to PA-15) |
-| [`prompt-templates/`](prompt-templates/) | Reusable prompt template library for any presentation (PT-01 to PT-30 + advanced patterns), as `.md`, `.pdf` and copy-paste `.txt` |
+| [`prompt-templates/`](prompt-templates/) | Reusable prompt template library for any presentation (PT-01 to PT-30 plus PT-01A, and advanced patterns), as `.md`, `.pdf` and copy-paste `.txt` |
 | [`model-answers/`](model-answers/) | Model answer deck for the Voice Fuelling case (PDF + editable PPTX) |
 
 ## Pick your topic: Track A or Track B

@@ -1,6 +1,6 @@
 # Prompt Template Library: Presentations
 
-30 reusable prompt templates (PT-01 to PT-30) plus 6 advanced patterns, covering every stage from the first brief to the Q&A. They are not tied to the workshop case, so you can use them for any deck.
+31 reusable prompt templates (PT-01 to PT-30 and PT-01A), plus 6 advanced patterns, covering every stage from the first brief to the Q&A. They are not tied to the workshop case, so you can use them for any deck.
 
 | File | Use it for |
 |---|---|

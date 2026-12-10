@@ -30,7 +30,7 @@ Every template uses the same six-part anatomy. Once you know it, you can write y
 
 | Stage | Core | Advanced |
 |---|---|---|
-| A. Plan & audience | PT-01, PT-02, PT-04 | PT-03 |
+| A. Plan & audience | PT-01, PT-01A, PT-02, PT-04 | PT-03 |
 | B. Storyline | PT-05, PT-06 | PT-07, PT-08, PT-09 |
 | C. Content & reframing | PT-10 | PT-11, PT-12, PT-13 |
 | D. Build the deck | PT-14, PT-18 | PT-15, PT-16, PT-17 |
@@ -60,6 +60,27 @@ CONSTRAINTS: Do not invent facts I did not give you.
 SELF-CHECK: Mark any cell you filled by inference with [ASSUMPTION].
 ```
 **Watch for:** the model answering its own questions. If it does, say "one question at a time, wait for my answer".
+
+### PT-01A · Answer the interview from your sources
+`Core` · **Best in:** Gemini Notebook, then the PT-01 chat · **Use when:** your evidence is in documents and you want to answer PT-01's seven questions in one short, sourced message.
+
+```text
+ROLE: You are a research assistant working only from my sources.
+CONTEXT: I am answering an AI interview for a presentation brief for {{audience}}.
+My decision (use it for the Decision and One sentence rows): {{your decision, verb first}}.
+TASK: Using ONLY {{my sources}}, answer the 7 interview questions below.
+CONSTRAINTS: Max 25 words per answer. Copy numbers exactly, with the same
+measure and unit. Ignore {{unverified sections}}. Add no new facts; if the
+sources do not say, write "Not in sources".
+OUTPUT: Only a table with 2 columns (Question | Answer) and these 7 rows:
+1 Audience · 2 Decision · 3 One sentence · 4 Evidence (3 strongest numbers) ·
+5 Objections (3, with a one-line answer each) · 6 Constraints · 7 Tone.
+THEN, in the interview chat, when question 1 appears, paste:
+"Here are my answers to all 7 questions. Use only these answers. Write the
+brief table now: max 25 words per cell, no notes before or after the table."
++ the table.
+```
+**Watch for:** two things. Without the 25-word rule, Notebook writes a long essay (980 words in the course test, against 224 with this template). And when the interview chat rewrites your answers into the brief, check that every number and word survived: in the test, "37% less time" became "37% faster".
 
 ### PT-02 · Stakeholder panel simulation
 `Core` · **Best in:** Gemini · **Use when:** you know who is in the room and want to anticipate their reactions.
