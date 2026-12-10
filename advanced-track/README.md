@@ -1,4 +1,3 @@
-
 # Advanced Track: overview
 
 **You already write good prompts.** This track is for you. It uses the same case (Voice Fuelling), the same practice pack (P1–P5) and the **same exercise time slots** as the Core track. Only the challenge is harder. When the trainer says *"Exercise 3, eight minutes"*, Core participants open the workbook and you open the Advanced module 3 challenge.

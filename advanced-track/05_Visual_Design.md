@@ -1,4 +1,3 @@
-
 # Module 5 (Advanced): design system, annotated chart, accessibility audit
 
 **Runs alongside:** Core Exercise 5 (12 min, Gemini side panel in Google Slides) · **Uses:** your draft deck, P3 · **Output:** design-system prompt + one rebuilt chart slide + audit table

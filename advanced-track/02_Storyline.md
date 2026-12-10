@@ -1,4 +1,3 @@
-
 # Module 2 (Advanced): pyramid stress test and the case for "no"
 
 **Runs alongside:** Core Exercise 2 (10 min) · **Uses:** P1, P2, P3, P5 ghost deck · **Output:** tested ghost deck + appendix plan

@@ -1,4 +1,3 @@
-
 # Module 3 (Advanced): house voice and number integrity
 
 **Runs alongside:** Core Exercise 3 (8 min) · **Uses:** P4 slides 5–7, P3 · **Output:** reusable house-voice spec + verified rewrites

@@ -1,4 +1,3 @@
-
 # Module 4 (Advanced): spec once, render twice, verify in code
 
 **Runs alongside:** Core Exercise 4 (12 min) · **Uses:** your ghost deck, P3 workbook, your house-voice spec · **Output:** slide spec + 2 drafts + scorecard + verified numbers
@@ -9,7 +8,7 @@ Core participants generate a deck in one tool. Advanced participants separate **
 
 1. **Slide spec.** A structured description of every slide: title, message, evidence with source, visual, notes and constraints. The spec, not the tool output, is your **single source of truth**. If you change tool, change template or translate, you start again from the spec.
 2. **Render in two tools, then score.** The same spec goes into two tools (e.g. Gemini Canvas and Gemini in Google Slides, or Gemini Notebook and Canvas). You score both against the same rubric, so you are choosing on evidence rather than on first impression.
-3. **Verify the maths in code.** Never trust a language model's arithmetic. Upload P3 to Gemini (or open it in Google Sheets and use Gemini in Sheets) and ask it to compute the derived numbers *and show the code or formulas*.
+3. **Verify the maths in code.** Never trust a language model's arithmetic. Upload P3 to Gemini and ask it to compute the derived numbers *and show the code or formulas*.
 
 ## The challenge (12 min)
 
@@ -53,8 +52,7 @@ If a slide needs a number that is not in the evidence, write "MISSING".
 **Step 4: Verify in code (3 min).** Upload **P3_Beta_Metrics_SYNTHETIC.xlsx**:
 
 ```text
-PA-09  SHOW-YOUR-WORK DATA ANALYST              (Gemini with file upload, or
-                                                  Gemini in Google Sheets)
+PA-09  SHOW-YOUR-WORK DATA ANALYST              (Gemini with file upload)
 Using the attached workbook ONLY, compute with code and show the code:
 1. Weighted overall first-attempt recognition (Language sheet).
 2. Weighted recognition for English + Bahasa Melayu only (re-weighted to 100%).
@@ -77,7 +75,7 @@ Expected results to check against: **94.8%**, **95.6%**, overall fails / Phase 1
 ## Stretch
 
 - **Revise one slide only.** In Gemini Notebook, use the single-slide revise option. In Canvas, ask for "change slide 3 only and keep everything else identical". Check that nothing else changed.
-- **Native chart.** Ask the code-capable tool to produce the language-accuracy chart as an image *and* give you the exact steps to rebuild it natively in Google Slides (Sheets → Insert → Chart → link), so the numbers stay editable.
+- **Native chart.** Ask the code-capable tool to produce the language-accuracy chart as an image *and* give you the exact steps to rebuild it natively in Google Slides (Insert → Chart), so the numbers stay editable.
 - **Spec → pre-read.** Use the same spec to generate the 150-word pre-read email (P-20). Same source, different format.
 
 ## Traps seen in testing

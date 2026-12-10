@@ -1,4 +1,3 @@
-
 # Module 1 (Advanced): power map and blind rehearsal
 
 **Runs alongside:** Core Exercise 1 (8 min) · **Uses:** P1 case brief, P2 notes · **Output:** brief + pre-wire table

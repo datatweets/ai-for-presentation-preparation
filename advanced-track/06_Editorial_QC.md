@@ -1,4 +1,3 @@
-
 # Module 6 (Advanced): test your reviewer, then war-game the Q&A
 
 **Runs alongside:** Core Exercise 6 (10 min in class, finish after class) · **Uses:** your draft deck, P2, P3 · **Output:** reviewer scorecard + Q&A war-game table + backup slide list

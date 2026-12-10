@@ -184,7 +184,7 @@ If anything in the spec is impossible to render, list it at the end
 instead of changing it.
 {{paste spec}}
 
-===== PT-17 · Show-your-work data analyst  [Advanced]  (Gemini with the spreadsheet uploaded, or Gemini in Google Sheets)
+===== PT-17 · Show-your-work data analyst  [Advanced]  (Gemini with the spreadsheet uploaded)
 Using the attached {{file}} ONLY, compute with code and SHOW THE CODE:
 {{1. metric … 2. metric …}}
 OUTPUT: Table: Metric | Value | Formula | Sheet/cells used.

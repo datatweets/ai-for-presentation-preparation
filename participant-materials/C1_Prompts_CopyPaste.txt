@@ -157,7 +157,6 @@ of max 12 words, keep body text to max 25 words per slide, and keep every
 number exactly as it is. Do not add facts, terms or numbers.
 Then list what you changed, slide by slide.
 
-===== P-22  =AI() labels and categories  (Google Sheets: type in a cell, then Generate and insert)
-=AI("In max 8 words, what does this mean for customers vs the 92% gate?", A5:C5)
-=AI("Classify into: mic permission, noise, language, other", A2)
-Check every output against the numbers before you use it.
+Focused follow-up on a selected headline:
+Rewrite the selected headline for [reader] in 12 words or fewer. Use only [source passage]. Preserve the measure, unit and comparison. Flag anything unsupported.
+

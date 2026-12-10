@@ -1,4 +1,3 @@
-
 # Prompt Template Library: Presentations
 
 Reusable, fill-in-the-blank prompt templates for every stage of building a presentation, from the first brief to the Q&A. They are **not tied to the workshop case**: use them for any deck, in any department.
@@ -282,7 +281,7 @@ instead of changing it.
 ```
 
 ### PT-17 · Show-your-work data analyst
-`Advanced` · **Best in:** Gemini with the spreadsheet uploaded, or Gemini in Google Sheets · **Use when:** any number on a slide is calculated (totals, weighted averages, % change, costs).
+`Advanced` · **Best in:** Gemini with the spreadsheet uploaded · **Use when:** any number on a slide is calculated (totals, weighted averages, % change, costs).
 
 ```text
 Using the attached {{file}} ONLY, compute with code and SHOW THE CODE:
